@@ -1,0 +1,32 @@
+# Секреты и служебное — никогда не отправлять в Git
+scripts/.env
+scripts/.venv/
+scripts/.bot_state.json
+scripts/.nightly.lock
+scripts/*.log
+scripts/crontab_backup_*.txt
+*.key
+*.pem
+*_secret*
+
+# Кэш Obsidian и системный мусор
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+.DS_Store
+Thumbs.db
+__pycache__/
+*.pyc
+
+# Резервные копии хранятся отдельно от Git
+backups/
+*.zip
+
+.env
+.env.*
+!scripts/.env.example
+.venv/
+.obsidian/
+*.log
+*.tmp
+*.bak
