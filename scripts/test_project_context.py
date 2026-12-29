@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Aleksandr Pridacha (Spalexy)
+# SPDX-License-Identifier: MIT
+# License text: LICENSES/MIT.txt
+
 """Offline tests for all three SessionStart integrations and the approved capture pipeline."""
 import hashlib
 import json

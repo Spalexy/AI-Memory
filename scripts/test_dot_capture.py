@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Aleksandr Pridacha (Spalexy)
+# SPDX-License-Identifier: MIT
+# License text: LICENSES/MIT.txt
+
 """Локальные проверки на вымышленном разговоре во временной папке."""
 import hashlib
 import json

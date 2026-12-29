@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Aleksandr Pridacha (Spalexy)
+# SPDX-License-Identifier: MIT
+# License text: LICENSES/MIT.txt
+
 """Read project memory locally for SessionStart or search it with --query."""
 import argparse
 import hashlib

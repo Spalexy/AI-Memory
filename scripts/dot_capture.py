@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Aleksandr Pridacha (Spalexy)
+# SPDX-License-Identifier: MIT
+# License text: LICENSES/MIT.txt
+
 """Захват одной согласованной заметки из Dot, Codex, Claude Code или Antigravity. Сеть не используется."""
 import argparse
 import json

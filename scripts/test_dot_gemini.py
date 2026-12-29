@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Aleksandr Pridacha (Spalexy)
+# SPDX-License-Identifier: MIT
+# License text: LICENSES/MIT.txt
+
 """Offline integration checks. --live adds one synthetic Gemini request."""
 from contextlib import redirect_stdout
 import io

@@ -25,3 +25,20 @@ python3 -B scripts/test_project_context.py
 [Сохранение заметок](Память_Dot.md) · [Очередь и согласия](Dot_и_Gemini.md) · [Контекст и поиск](Память_проектов.md) · [Безопасность](SECURITY.md)
 
 **English summary.** A local Markdown memory workflow with separate consent for model submission and wiki writes, explicit decision versioning, and bounded lexical retrieval scoped to a registered project. Offline tests use isolated synthetic vaults.
+
+## Происхождение и лицензия / Provenance and license
+
+Основа проекта — [AI-Memory-Starter-Pack от Андрея explAIn](https://t.me/andrey_explain/23), вдохновлённый [LLM Wiki Андрея Карпати](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). AI-Memory расширяет исходный комплект интеграцией Dot–Gemini, согласованным захватом заметок и поиском по контексту проекта.
+
+[MIT](LICENSES/MIT.txt) применяется **только** к следующим шести файлам в части прав, принадлежащих Александру Придаче (Spalexy):
+
+- `scripts/dot_capture.py`
+- `scripts/dot_gemini.py`
+- `scripts/project_context.py`
+- `scripts/test_dot_capture.py`
+- `scripts/test_dot_gemini.py`
+- `scripts/test_project_context.py`
+
+Остальные файлы, включая материалы исходного комплекта и внесённые в них изменения, не лицензируются этим уведомлением. Лицензия исходного комплекта и разрешение на распространение производной версии пока не подтверждены. Это уведомление не предоставляет прав на сторонние материалы или зависимости и не заменяет разрешение их правообладателей.
+
+**English:** The project builds on the [AI-Memory-Starter-Pack](https://t.me/andrey_explain/23), inspired by [Andrej Karpathy’s LLM Wiki](https://gist.github.com/karpathy/442a6bf555914893e9891c11519de94f). The MIT license applies only to the six explicitly listed files above, to the extent of rights held by Aleksandr Pridacha (Spalexy). It is not a repository-wide license. All other files and third-party material are excluded; the underlying starter pack's redistribution permissions remain unverified.

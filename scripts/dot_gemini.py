@@ -1,3 +1,7 @@
+# SPDX-FileCopyrightText: 2026 Aleksandr Pridacha (Spalexy)
+# SPDX-License-Identifier: MIT
+# License text: LICENSES/MIT.txt
+
 """Dot → Antigravity. One explicitly approved text file per request."""
 import argparse
 from collections import Counter, defaultdict
